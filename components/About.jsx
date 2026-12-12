@@ -44,7 +44,7 @@ const About = () => {
                   />
                 </motion.div>
                 <div className="absolute text-center text-white">
-                  <div className="text-4xl font-bold leading-none">3+</div>
+                  <div className="text-4xl font-bold leading-none">4+</div>
                   <div className="leading-none text-center">Years of <br /> Experience</div>
                 </div>
               </div>
@@ -54,9 +54,10 @@ const About = () => {
           <div className="text-center xl:text-left w-full xl:w-[50%] mx-auto xl:mx-0 flex flex-col gap-6">
             <div>
               <AnimatedText text="My Name is Md Ridoy Khan" textStyles="h2 mb-2"/>
-              <p className="text-lg">Frontend Developer</p>
+              <p className="text-lg">Senior Frontend Developer &amp; Laravel Developer</p>
+              <p className="text-base text-primary font-semibold">Assistant Manager at Cubix Technology</p>
             </div>
-            <p className="max-w-[680px] mx-auto xl:mx-0 mb-2">I create visually stunning and functional website using modern frontend technologies with react and next js. Explore my work to see how i combine creativity with technical skill to deliver exception digital expperiences.</p>
+            <p className="max-w-[680px] mx-auto xl:mx-0 mb-2">I build visually stunning and functional web applications with React, Next.js and TypeScript, and develop scalable back-end APIs with Laravel. With 4+ years of experience, I currently work as an Assistant Manager at Cubix Technology on a hotel Property Management System, on both the front-end and the back-end. Explore my work to see how I combine creativity with technical skill to deliver exceptional digital experiences.</p>
             {/* info items */}
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-max mx-auto xl:mx-0 items-center xl:place-items-stretch place-items-center">
               {/* item 1 */}

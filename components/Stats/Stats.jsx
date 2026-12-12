@@ -2,7 +2,7 @@ import StatsItem from "./StatsItem";
 
 const statsData = [
     {
-        endCountNum: 3,
+        endCountNum: 4,
         endCountText: "+",
         text: "Years Of Experience",
     },

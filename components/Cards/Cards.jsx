@@ -32,7 +32,10 @@ const journey = [
         logoUrl: "/assets/journey/experience/logo-2.svg",
         position: "Senior Front End Developer",
         duration: "01 April 2025 - 30 June 2025",
-        description: "Worked on an innovative social media platform using React and Next.js. The platform connects users with verified experts through messaging, video responses, and group calls. Developed responsive user interfaces and key features like the Star Wish module for personalized video messages. Focused on performance optimization, seamless UX, and scalable front-end architecture."
+        description: "Worked on an innovative social media platform using React and Next.js. The platform connects users with verified experts through messaging, video responses, and group calls. Developed responsive user interfaces and key features like the Star Wish module for personalized video messages. Focused on performance optimization, seamless UX, and scalable front-end architecture.",
+        links: [
+            "https://www.starconnect.com/",
+        ],
     },
     {
         type: "experience",
